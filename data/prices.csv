@@ -1,0 +1,131 @@
+date,provider,provider_name,type,type_name,plan,intro_usd_month,renewal_usd_month,intro_term_months,note,history_url
+2026-12-11,amazon-lightsail,"Amazon Lightsail",vps,"VPS Hosting","General Purpose 0.5 GB",5,5,1,,https://amazon-lightsail.hostloupe.com/price-history
+2026-12-11,amazon-lightsail,"Amazon Lightsail",vps,"VPS Hosting","General Purpose 1 GB",7,7,1,,https://amazon-lightsail.hostloupe.com/price-history
+2026-12-11,amazon-lightsail,"Amazon Lightsail",vps,"VPS Hosting","General Purpose 2 GB",12,12,1,,https://amazon-lightsail.hostloupe.com/price-history
+2026-12-11,amazon-lightsail,"Amazon Lightsail",vps,"VPS Hosting","General Purpose 4 GB",24,24,1,,https://amazon-lightsail.hostloupe.com/price-history
+2026-12-11,bluehost,Bluehost,shared,"Shared Hosting",Business,,15.99,36,,https://bluehost.hostloupe.com/price-history
+2026-12-11,bluehost,Bluehost,shared,"Shared Hosting",Starter,,11.49,36,,https://bluehost.hostloupe.com/price-history
+2026-12-11,bluehost,Bluehost,wordpress,"WordPress Hosting",Premium,,23.99,36,,https://bluehost.hostloupe.com/price-history
+2026-12-11,bluehost,Bluehost,wordpress,"WordPress Hosting",Pro,,19.49,36,,https://bluehost.hostloupe.com/price-history
+2026-12-17,cloudflare-registrar,"Cloudflare Registrar",cdn,CDN,Business,200,200,12,,https://cloudflare-registrar.hostloupe.com/price-history
+2026-12-17,cloudflare-registrar,"Cloudflare Registrar",cdn,CDN,Free,0,0,1,,https://cloudflare-registrar.hostloupe.com/price-history
+2026-12-17,cloudflare-registrar,"Cloudflare Registrar",cdn,CDN,Pro,20,20,12,,https://cloudflare-registrar.hostloupe.com/price-history
+2026-12-11,cloudways,Cloudways,cloud,"Cloud Hosting","Medium (DigitalOcean)",54,54,1,,https://cloudways.hostloupe.com/price-history
+2026-12-11,cloudways,Cloudways,cloud,"Cloud Hosting","Micro (DigitalOcean)",14,14,1,,https://cloudways.hostloupe.com/price-history
+2026-12-11,cloudways,Cloudways,cloud,"Cloud Hosting","Small (DigitalOcean)",28,28,1,,https://cloudways.hostloupe.com/price-history
+2026-12-11,digitalocean,DigitalOcean,vps,"VPS Hosting","Basic 1 GiB",6,6,1,,https://digitalocean.hostloupe.com/price-history
+2026-12-11,digitalocean,DigitalOcean,vps,"VPS Hosting","Basic 2 GiB",12,12,1,,https://digitalocean.hostloupe.com/price-history
+2026-12-11,digitalocean,DigitalOcean,vps,"VPS Hosting","Basic 4 GiB",24,24,1,,https://digitalocean.hostloupe.com/price-history
+2026-12-11,digitalocean,DigitalOcean,vps,"VPS Hosting","Basic 512 MiB",4,4,1,,https://digitalocean.hostloupe.com/price-history
+2026-12-11,dreamhost,DreamHost,shared,"Shared Hosting",Growth,3.49,8.99,48,,https://dreamhost.hostloupe.com/price-history
+2026-12-11,dreamhost,DreamHost,shared,"Shared Hosting",Launch,1.99,7.99,48,,https://dreamhost.hostloupe.com/price-history
+2026-12-11,dreamhost,DreamHost,shared,"Shared Hosting",Scale,7.99,19.99,48,,https://dreamhost.hostloupe.com/price-history
+2026-12-17,gandi,Gandi,shared,"Shared Hosting",Advanced,2,16.67,12,,https://gandi.hostloupe.com/price-history
+2026-12-17,gandi,Gandi,shared,"Shared Hosting",Business,7.99,25,12,,https://gandi.hostloupe.com/price-history
+2026-12-17,gandi,Gandi,shared,"Shared Hosting",Essential,2,2,12,,https://gandi.hostloupe.com/price-history
+2026-12-17,gandi,Gandi,shared,"Shared Hosting",Pro,5.99,20.83,12,,https://gandi.hostloupe.com/price-history
+2026-12-17,gandi,Gandi,shared,"Shared Hosting",Starter,2,12.5,12,,https://gandi.hostloupe.com/price-history
+2026-12-17,gandi,Gandi,vps,"VPS hosting",V-R1,6,6,1,,https://gandi.hostloupe.com/price-history
+2026-12-17,gandi,Gandi,vps,"VPS hosting",V-R12,62.45,62.45,1,,https://gandi.hostloupe.com/price-history
+2026-12-17,gandi,Gandi,vps,"VPS hosting",V-R16,106.2,106.2,1,,https://gandi.hostloupe.com/price-history
+2026-12-17,gandi,Gandi,vps,"VPS hosting",V-R2,10,10,1,,https://gandi.hostloupe.com/price-history
+2026-12-17,gandi,Gandi,vps,"VPS hosting",V-R4,19,19,1,,https://gandi.hostloupe.com/price-history
+2026-12-17,gandi,Gandi,vps,"VPS hosting",V-R8,38,38,1,,https://gandi.hostloupe.com/price-history
+2026-12-11,greengeeks,GreenGeeks,shared,"Shared Hosting","Lite 25",2.95,14.95,12,,https://greengeeks.hostloupe.com/price-history
+2026-12-11,greengeeks,GreenGeeks,shared,"Shared Hosting","Premium 100",8.95,31.95,12,,https://greengeeks.hostloupe.com/price-history
+2026-12-11,greengeeks,GreenGeeks,shared,"Shared Hosting","Pro 50",4.95,19.95,12,,https://greengeeks.hostloupe.com/price-history
+2026-12-13,hostinger,Hostinger,agency,"Agency hosting","Agency Growth",64,,24,"Cyber Week prices",https://hostinger.hostloupe.com/price-history
+2026-12-13,hostinger,Hostinger,agency,"Agency hosting","Agency Professional",44,,24,"Cyber Week prices",https://hostinger.hostloupe.com/price-history
+2026-12-13,hostinger,Hostinger,agency,"Agency hosting","Agency Startup",29,49,24,"Cyber Week prices",https://hostinger.hostloupe.com/price-history
+2026-12-13,hostinger,Hostinger,ai-automation,"AI agents & automation","VM 1",4.99,9.99,24,"Cyber Week prices",https://hostinger.hostloupe.com/price-history
+2026-12-13,hostinger,Hostinger,ai-automation,"AI agents & automation","VM 2",6.99,12.99,24,"Cyber Week prices",https://hostinger.hostloupe.com/price-history
+2026-12-13,hostinger,Hostinger,ai-automation,"AI agents & automation","VM 3",9.99,15.99,24,"Cyber Week prices",https://hostinger.hostloupe.com/price-history
+2026-12-13,hostinger,Hostinger,ai-automation,"AI agents & automation","VM 4",11.99,18.99,24,"Cyber Week prices",https://hostinger.hostloupe.com/price-history
+2026-12-13,hostinger,Hostinger,ai-builder,"AI Builder",Premium,1.99,10.99,,"Cyber Week prices",https://hostinger.hostloupe.com/price-history
+2026-12-13,hostinger,Hostinger,ai-builder,"AI Builder",Pro,7.99,25.99,,"Cyber Week prices",https://hostinger.hostloupe.com/price-history
+2026-12-13,hostinger,Hostinger,ai-builder,"AI Builder",Unlimited,2.79,16.99,,"Cyber Week prices",https://hostinger.hostloupe.com/price-history
+2026-12-13,hostinger,Hostinger,ecommerce,Ecommerce,"Ecommerce Growth",1.99,1.99,12,"Cyber Week prices",https://hostinger.hostloupe.com/price-history
+2026-12-13,hostinger,Hostinger,ecommerce,Ecommerce,Pro,7.99,25.99,,"Cyber Week prices",https://hostinger.hostloupe.com/price-history
+2026-12-13,hostinger,Hostinger,ecommerce,Ecommerce,Unlimited,2.79,16.99,,"Cyber Week prices",https://hostinger.hostloupe.com/price-history
+2026-12-13,hostinger,Hostinger,email,"Business email","Plus Google Workspace",21.99,21.99,12,"Cyber Week prices",https://hostinger.hostloupe.com/price-history
+2026-12-13,hostinger,Hostinger,email,"Business email","Premium Business",2.99,3.99,12,"Cyber Week prices",https://hostinger.hostloupe.com/price-history
+2026-12-13,hostinger,Hostinger,email,"Business email","Standard Business",1.39,2.79,12,"Cyber Week prices",https://hostinger.hostloupe.com/price-history
+2026-12-13,hostinger,Hostinger,email,"Business email","Standard Google Workspace",13.99,13.99,12,"Cyber Week prices",https://hostinger.hostloupe.com/price-history
+2026-12-13,hostinger,Hostinger,email,"Business email","Starter Business",0.59,1.59,12,"Cyber Week prices",https://hostinger.hostloupe.com/price-history
+2026-12-13,hostinger,Hostinger,email,"Business email","Starter Google Workspace",6.99,6.99,12,"Cyber Week prices",https://hostinger.hostloupe.com/price-history
+2026-12-13,hostinger,Hostinger,email-marketing,"Email marketing",Grow,1.74,2.49,12,"Cyber Week prices",https://hostinger.hostloupe.com/price-history
+2026-12-13,hostinger,Hostinger,email-marketing,"Email marketing",Pro,2.79,3.99,12,"Cyber Week prices",https://hostinger.hostloupe.com/price-history
+2026-12-13,hostinger,Hostinger,email-marketing,"Email marketing",Starter,0,1.49,12,"Cyber Week prices",https://hostinger.hostloupe.com/price-history
+2026-12-11,hostinger,Hostinger,shared,"Shared Hosting",Premium,1.99,10.99,48,,https://hostinger.hostloupe.com/price-history
+2026-12-13,hostinger,Hostinger,shared,"Shared Hosting",Premium,1.99,10.99,48,"Cyber Week prices",https://hostinger.hostloupe.com/price-history
+2026-12-13,hostinger,Hostinger,shared,"Shared Hosting",Pro,7.99,25.99,48,"Cyber Week prices",https://hostinger.hostloupe.com/price-history
+2026-12-11,hostinger,Hostinger,shared,"Shared Hosting",Unlimited,2.79,16.99,48,,https://hostinger.hostloupe.com/price-history
+2026-12-13,hostinger,Hostinger,shared,"Shared Hosting",Unlimited,2.79,16.99,48,"Cyber Week prices",https://hostinger.hostloupe.com/price-history
+2026-12-13,hostinger,Hostinger,vps,"VPS hosting","KVM 1",6.49,11.99,24,"Cyber Week prices",https://hostinger.hostloupe.com/price-history
+2026-12-13,hostinger,Hostinger,vps,"VPS hosting","KVM 2",8.79,14.99,24,"Cyber Week prices",https://hostinger.hostloupe.com/price-history
+2026-12-13,hostinger,Hostinger,vps,"VPS hosting","KVM 4",12.99,28.99,24,"Cyber Week prices",https://hostinger.hostloupe.com/price-history
+2026-12-13,hostinger,Hostinger,vps,"VPS hosting","KVM 8",25.99,49.99,24,"Cyber Week prices",https://hostinger.hostloupe.com/price-history
+2026-12-11,hostinger,Hostinger,wordpress,"WordPress Hosting",Agency,29,49,,,https://hostinger.hostloupe.com/price-history
+2026-12-11,hostinger,Hostinger,wordpress,"WordPress Hosting",Pro,7.99,25.99,,,https://hostinger.hostloupe.com/price-history
+2026-12-11,inmotion-hosting,"InMotion Hosting",shared,"Shared Hosting",Launch,3.49,13.99,36,,https://inmotion-hosting.hostloupe.com/price-history
+2026-12-11,inmotion-hosting,"InMotion Hosting",shared,"Shared Hosting",Power,4.49,17.99,36,,https://inmotion-hosting.hostloupe.com/price-history
+2026-12-11,inmotion-hosting,"InMotion Hosting",shared,"Shared Hosting",Pro,8.49,24.99,36,,https://inmotion-hosting.hostloupe.com/price-history
+2026-12-11,kinsta,Kinsta,wordpress,"WordPress Hosting","Single 35k",35,35,1,,https://kinsta.hostloupe.com/price-history
+2026-12-11,kinsta,Kinsta,wordpress,"WordPress Hosting","Single 65k",50,50,1,,https://kinsta.hostloupe.com/price-history
+2026-12-11,kinsta,Kinsta,wordpress,"WordPress Hosting","WP 2",70,70,1,,https://kinsta.hostloupe.com/price-history
+2026-12-11,kinsta,Kinsta,wordpress,"WordPress Hosting","WP 5",115,115,1,,https://kinsta.hostloupe.com/price-history
+2026-12-11,linode,"Linode (Akamai Cloud)",vps,"VPS Hosting","Linode 2 GB",12,12,1,,https://linode.hostloupe.com/price-history
+2026-12-11,linode,"Linode (Akamai Cloud)",vps,"VPS Hosting","Linode 4 GB",24,24,1,,https://linode.hostloupe.com/price-history
+2026-12-11,linode,"Linode (Akamai Cloud)",vps,"VPS Hosting","Linode 8 GB",48,48,1,,https://linode.hostloupe.com/price-history
+2026-12-11,linode,"Linode (Akamai Cloud)",vps,"VPS Hosting","Nanode 1 GB",5,5,1,,https://linode.hostloupe.com/price-history
+2026-12-11,namecheap,Namecheap,shared,"Shared Hosting",Stellar,,4.66,12,,https://namecheap.hostloupe.com/price-history
+2026-12-11,namecheap,Namecheap,shared,"Shared Hosting","Stellar Business",,10.74,12,,https://namecheap.hostloupe.com/price-history
+2026-12-11,namecheap,Namecheap,shared,"Shared Hosting","Stellar Plus",,7.12,12,,https://namecheap.hostloupe.com/price-history
+2026-12-11,ovhcloud,OVHcloud,vps,"VPS Hosting",VPS-1,4.54,4.54,1,,https://ovhcloud.hostloupe.com/price-history
+2026-12-11,ovhcloud,OVHcloud,vps,"VPS Hosting",VPS-2,8.5,8.5,1,,https://ovhcloud.hostloupe.com/price-history
+2026-12-11,ovhcloud,OVHcloud,vps,"VPS Hosting",VPS-3,12.32,12.32,1,,https://ovhcloud.hostloupe.com/price-history
+2026-12-15,siteground,SiteGround,cloud,"Cloud hosting",Business,200,200,1,,https://siteground.hostloupe.com/price-history
+2026-12-15,siteground,SiteGround,cloud,"Cloud hosting","Business Plus",300,300,1,,https://siteground.hostloupe.com/price-history
+2026-12-15,siteground,SiteGround,cloud,"Cloud hosting","Jump Start",100,100,1,,https://siteground.hostloupe.com/price-history
+2026-12-15,siteground,SiteGround,cloud,"Cloud hosting","Super Power",400,400,1,,https://siteground.hostloupe.com/price-history
+2026-12-15,siteground,SiteGround,email-marketing,"Email marketing","1000 Contacts",3.4,16.99,12,,https://siteground.hostloupe.com/price-history
+2026-12-15,siteground,SiteGround,email-marketing,"Email marketing","1500 Contacts",4.6,22.99,12,,https://siteground.hostloupe.com/price-history
+2026-12-15,siteground,SiteGround,email-marketing,"Email marketing","2500 Contacts",6.6,32.99,12,,https://siteground.hostloupe.com/price-history
+2026-12-15,siteground,SiteGround,email-marketing,"Email marketing","500 Contacts",2.4,11.99,12,,https://siteground.hostloupe.com/price-history
+2026-12-15,siteground,SiteGround,shared,"Shared Hosting",GoGeek,10.69,44.99,12,,https://siteground.hostloupe.com/price-history
+2026-12-11,siteground,SiteGround,shared,"Shared Hosting",GrowBig,4.99,29.99,12,,https://siteground.hostloupe.com/price-history
+2026-12-15,siteground,SiteGround,shared,"Shared Hosting",GrowBig,6.69,29.99,12,,https://siteground.hostloupe.com/price-history
+2026-12-11,siteground,SiteGround,shared,"Shared Hosting",StartUp,2.99,17.99,12,,https://siteground.hostloupe.com/price-history
+2026-12-15,siteground,SiteGround,shared,"Shared Hosting",StartUp,3.99,17.99,12,,https://siteground.hostloupe.com/price-history
+2026-12-11,siteground,SiteGround,wordpress,"WordPress Hosting",GoGeek,7.99,44.99,,,https://siteground.hostloupe.com/price-history
+2026-12-17,spaceship,Spaceship,app-hosting,"App hosting (PaaS)","Extra Large",52.57,52.57,1,,https://spaceship.hostloupe.com/price-history
+2026-12-17,spaceship,Spaceship,app-hosting,"App hosting (PaaS)",Large,25.92,25.92,1,,https://spaceship.hostloupe.com/price-history
+2026-12-17,spaceship,Spaceship,app-hosting,"App hosting (PaaS)",Medium,12.96,12.96,1,,https://spaceship.hostloupe.com/price-history
+2026-12-17,spaceship,Spaceship,app-hosting,"App hosting (PaaS)",Micro,3.6,3.6,1,,https://spaceship.hostloupe.com/price-history
+2026-12-17,spaceship,Spaceship,app-hosting,"App hosting (PaaS)",Small,6.48,6.48,1,,https://spaceship.hostloupe.com/price-history
+2026-12-17,spaceship,Spaceship,cdn,CDN,Advanced,28.88,38.88,1,,https://spaceship.hostloupe.com/price-history
+2026-12-17,spaceship,Spaceship,cdn,CDN,Basic,7.88,8.88,1,,https://spaceship.hostloupe.com/price-history
+2026-12-17,spaceship,Spaceship,cdn,CDN,Medium,14.88,18.88,1,,https://spaceship.hostloupe.com/price-history
+2026-12-17,spaceship,Spaceship,email,"Business email",Advanced,3.88,3.88,1,,https://spaceship.hostloupe.com/price-history
+2026-12-17,spaceship,Spaceship,email,"Business email",Business,2.88,2.88,1,,https://spaceship.hostloupe.com/price-history
+2026-12-17,spaceship,Spaceship,email,"Business email",Pro,0.98,0.98,1,,https://spaceship.hostloupe.com/price-history
+2026-12-17,spaceship,Spaceship,marketing-suite,"Marketing suite",Advanced,33.88,33.88,1,,https://spaceship.hostloupe.com/price-history
+2026-12-17,spaceship,Spaceship,marketing-suite,"Marketing suite",Essential,15.88,15.88,1,,https://spaceship.hostloupe.com/price-history
+2026-12-17,spaceship,Spaceship,marketing-suite,"Marketing suite",Pro,28.88,28.88,1,,https://spaceship.hostloupe.com/price-history
+2026-12-17,spaceship,Spaceship,shared,"Shared Hosting",Essential,1.66,2.41,12,,https://spaceship.hostloupe.com/price-history
+2026-12-17,spaceship,Spaceship,shared,"Shared Hosting",Pro,2.41,4.07,12,,https://spaceship.hostloupe.com/price-history
+2026-12-17,spaceship,Spaceship,shared,"Shared Hosting",Supreme,3.24,5.74,12,,https://spaceship.hostloupe.com/price-history
+2026-12-17,spaceship,Spaceship,vps,"VPS hosting","CPU-optimized 1",5.7,5.7,12,,https://spaceship.hostloupe.com/price-history
+2026-12-17,spaceship,Spaceship,vps,"VPS hosting","CPU-optimized 2",11.45,11.45,12,,https://spaceship.hostloupe.com/price-history
+2026-12-17,spaceship,Spaceship,vps,"VPS hosting","CPU-optimized 3",22.24,22.24,12,,https://spaceship.hostloupe.com/price-history
+2026-12-17,spaceship,Spaceship,vps,"VPS hosting","Memory-optimized 1",16.49,16.49,12,,https://spaceship.hostloupe.com/price-history
+2026-12-17,spaceship,Spaceship,vps,"VPS hosting","Memory-optimized 2",32.32,32.32,12,,https://spaceship.hostloupe.com/price-history
+2026-12-17,spaceship,Spaceship,vps,"VPS hosting","Standard 1",3.54,3.54,12,,https://spaceship.hostloupe.com/price-history
+2026-12-17,spaceship,Spaceship,vps,"VPS hosting","Standard 2",8.57,8.57,12,,https://spaceship.hostloupe.com/price-history
+2026-12-17,spaceship,Spaceship,vps,"VPS hosting","Standard 3",18.66,18.66,12,,https://spaceship.hostloupe.com/price-history
+2026-12-17,spaceship,Spaceship,vps,"VPS hosting","Standard 4",38.12,38.12,12,,https://spaceship.hostloupe.com/price-history
+2026-12-17,spaceship,Spaceship,website-builder,"Website builder","Alf Website Studio",5,5,1,,https://spaceship.hostloupe.com/price-history
+2026-12-17,spaceship,Spaceship,wordpress,"WordPress hosting","EasyWP Starter",2.41,5.74,12,,https://spaceship.hostloupe.com/price-history
+2026-12-17,spaceship,Spaceship,wordpress,"WordPress hosting","EasyWP Supersonic",4.07,11.57,12,,https://spaceship.hostloupe.com/price-history
+2026-12-17,spaceship,Spaceship,wordpress,"WordPress hosting","EasyWP Turbo",3.07,9.57,12,,https://spaceship.hostloupe.com/price-history
+2026-12-11,vultr,Vultr,vps,"VPS Hosting","Regular Performance 0.5 GB",2.5,2.5,1,,https://vultr.hostloupe.com/price-history

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Hostloupe hosting price history"
+type: dataset
+authors:
+  - name: "Hostloupe"
+    website: "https://hostloupe.com/"
+repository-code: "https://github.com/hostloupe/hosting-price-history"
+url: "https://hostloupe.com/"
+license: CC-BY-4.0

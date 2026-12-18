@@ -1,0 +1,80 @@
+{
+  "name": "hosting-price-history",
+  "title": "Hostloupe hosting price history",
+  "description": "Dated intro and renewal prices for web hosting plans (shared, WordPress, VPS, cloud and more), checked by hand on each provider's official pricing page.",
+  "homepage": "https://hostloupe.com/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "resources": [
+    {
+      "name": "prices",
+      "path": "data/prices.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "date",
+            "description": "Day the price was checked (YYYY-MM-DD)",
+            "type": "date"
+          },
+          {
+            "name": "provider",
+            "description": "Provider id (slug)",
+            "type": "string"
+          },
+          {
+            "name": "provider_name",
+            "description": "Provider name",
+            "type": "string"
+          },
+          {
+            "name": "type",
+            "description": "Product type id, e.g. `shared`, `vps`, `wordpress`",
+            "type": "string"
+          },
+          {
+            "name": "type_name",
+            "description": "Product type name",
+            "type": "string"
+          },
+          {
+            "name": "plan",
+            "description": "Plan name as the provider shows it",
+            "type": "string"
+          },
+          {
+            "name": "intro_usd_month",
+            "description": "Intro (first-term) price, US$ per month",
+            "type": "number"
+          },
+          {
+            "name": "renewal_usd_month",
+            "description": "Renewal price, US$ per month",
+            "type": "number"
+          },
+          {
+            "name": "intro_term_months",
+            "description": "Months the intro price is billed for (empty if unknown)",
+            "type": "integer"
+          },
+          {
+            "name": "note",
+            "description": "Short public note, e.g. \"Black Friday\"",
+            "type": "string"
+          },
+          {
+            "name": "history_url",
+            "description": "Page on hostloupe.com with the full history and calendar",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ]
+}
